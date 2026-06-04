@@ -8,5 +8,10 @@ src/data/
 .vscode
 __pycache__/
 .pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
 *.pyc
 .ipynb_checkpoints/
+CLAUDE.md
