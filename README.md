@@ -40,6 +40,9 @@ The production deployment uses a containerized architecture on AWS, separating i
 | Object storage | S3 | Stores parquet data and trained model artifacts |
 | CI/CD | GitHub Actions | Builds image, pushes to ECR, redeploys on merge |
 
+AWS services reference:
+- ECS Fargate is AWS's serverless container execution engine — you define and deploy Docker containers without managing the underlying EC2 instances.Similar to Azure Container Instances. 
+
 ## Diagram
 
 ```
