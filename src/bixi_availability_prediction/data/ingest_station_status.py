@@ -111,7 +111,7 @@ def save_snapshot(df: pd.DataFrame, env: str = BIXI_ENV) -> str:
         df.to_parquet(buffer, index=False)
         buffer.seek(0)
 
-        
+
         s3 = boto3.client("s3")
         s3.upload_fileobj(buffer, bucket, key)
         output = f"s3://{bucket}/{key}"
