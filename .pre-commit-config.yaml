@@ -1,0 +1,18 @@
+# Pre-commit hooks (proposal §4.2). Install once with: uv run pre-commit install
+# Run on all files with:                  uv run pre-commit run --all-files
+repos:
+  # Strip notebook outputs so data/results never leak into git diffs
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.7.1
+    hooks:
+      - id: nbstripout
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-added-large-files
+        args: ["--maxkb=1024"]
+      - id: check-yaml
+      - id: check-toml

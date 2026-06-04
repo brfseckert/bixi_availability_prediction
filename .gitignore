@@ -1,10 +1,14 @@
 .venv
 .env
 src/data/
-/notebooks/*.csv
 /notebooks/raw_data/*
 .claude
 *.egg-info/
+
+# Data & artifacts — never commit; these live in S3 (see proposal §4)
+*.parquet
+*.csv
+*.log
 .vscode
 __pycache__/
 .pytest_cache/
